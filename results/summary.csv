@@ -1,0 +1,19 @@
+﻿model,position,questions,correct_pct,unknown_questions,unknown_correct_pct
+gpt-4o-mini-2024-07-18,no documents,500,54.8,,
+gpt-4o-mini-2024-07-18,1,500,70.8,226,49.1
+gpt-4o-mini-2024-07-18,5,500,67.4,226,44.2
+gpt-4o-mini-2024-07-18,10,500,63.6,226,37.6
+gpt-4o-mini-2024-07-18,15,500,64.2,226,38.9
+gpt-4o-mini-2024-07-18,20,500,65.6,226,41.2
+gpt-6-luna,no documents,500,56.4,,
+gpt-6-luna,1,500,72.2,218,45.9
+gpt-6-luna,5,500,69.0,218,39.4
+gpt-6-luna,10,500,68.0,218,39.0
+gpt-6-luna,15,500,67.6,218,38.1
+gpt-6-luna,20,500,67.8,218,38.1
+claude-haiku-5-5,no documents,500,57.0,,
+claude-haiku-5-5,1,500,84.0,215,69.8
+claude-haiku-5-5,5,500,76.8,215,61.4
+claude-haiku-5-5,10,500,73.8,215,56.3
+claude-haiku-5-5,15,500,74.8,215,57.7
+claude-haiku-5-5,20,500,77.2,215,60.5

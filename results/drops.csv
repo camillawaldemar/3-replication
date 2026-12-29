@@ -1,0 +1,19 @@
+﻿model,questions,n,from_position,to_position,change_points,ci_low,ci_high,p_value
+claude-haiku-5-5,all,500,1,10,-10.2,-13.2,-7.2,<0.0001
+claude-haiku-5-5,all,500,10,20,3.4,0.6,6.2,0.0241
+claude-haiku-5-5,not answered without documents,215,1,10,-13.5,-18.6,-8.4,<0.0001
+claude-haiku-5-5,not answered without documents,215,10,20,4.2,-0.9,9.2,0.1496
+claude-haiku-5-5,no cut-off answers,415,1,10,-8.4,-11.4,-5.4,<0.0001
+claude-haiku-5-5,no cut-off answers,415,10,20,1.7,-1.2,4.6,0.3240
+gpt-4o-mini-2024-07-18,all,500,1,10,-7.2,-10.4,-4.0,<0.0001
+gpt-4o-mini-2024-07-18,all,500,10,20,2.0,-0.1,4.1,0.0987
+gpt-4o-mini-2024-07-18,not answered without documents,226,1,10,-11.5,-16.9,-6.1,<0.0001
+gpt-4o-mini-2024-07-18,not answered without documents,226,10,20,3.5,-0.1,7.2,0.0963
+gpt-4o-mini-2024-07-18,no cut-off answers,500,1,10,-7.2,-10.4,-4.0,<0.0001
+gpt-4o-mini-2024-07-18,no cut-off answers,500,10,20,2.0,-0.1,4.1,0.0987
+gpt-6-luna,all,500,1,10,-4.2,-7.1,-1.3,0.0065
+gpt-6-luna,all,500,10,20,-0.2,-2.5,2.1,1.0000
+gpt-6-luna,not answered without documents,218,1,10,-6.9,-12.3,-1.5,0.0201
+gpt-6-luna,not answered without documents,218,10,20,-0.9,-5.1,3.3,0.8318
+gpt-6-luna,no cut-off answers,500,1,10,-4.2,-7.1,-1.3,0.0065
+gpt-6-luna,no cut-off answers,500,10,20,-0.2,-2.5,2.1,1.0000

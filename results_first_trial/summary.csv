@@ -1,0 +1,19 @@
+﻿model,position,questions,correct_pct,unknown_questions,unknown_correct_pct
+gpt-4o-mini-2024-07-18,no documents,5,60.0,,
+gpt-4o-mini-2024-07-18,1,5,80.0,2,50.0
+gpt-4o-mini-2024-07-18,5,5,80.0,2,50.0
+gpt-4o-mini-2024-07-18,10,5,80.0,2,50.0
+gpt-4o-mini-2024-07-18,15,5,60.0,2,50.0
+gpt-4o-mini-2024-07-18,20,5,60.0,2,50.0
+gpt-6-luna,no documents,5,60.0,,
+gpt-6-luna,1,5,80.0,2,50.0
+gpt-6-luna,5,5,80.0,2,50.0
+gpt-6-luna,10,5,80.0,2,50.0
+gpt-6-luna,15,5,80.0,2,50.0
+gpt-6-luna,20,5,80.0,2,50.0
+claude-haiku-5-5,no documents,5,60.0,,
+claude-haiku-5-5,1,5,80.0,2,50.0
+claude-haiku-5-5,5,5,60.0,2,0.0
+claude-haiku-5-5,10,5,60.0,2,0.0
+claude-haiku-5-5,15,5,80.0,2,50.0
+claude-haiku-5-5,20,5,40.0,2,0.0
